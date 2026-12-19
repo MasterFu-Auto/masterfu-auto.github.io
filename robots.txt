@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://masterfu-auto.github.io/sitemap.xml
